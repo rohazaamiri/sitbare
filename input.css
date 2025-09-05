@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.hidden-sidebar {
+  transform: translate(-100%);
+}
